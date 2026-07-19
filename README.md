@@ -1,6 +1,6 @@
 # 🎌 animecli
 
-**Watch anime directly from your terminal — no browser, no ads, no distractions.**
+**Watch anime directly from your terminal — no browser, no ads, no distractions**
 
 Built in Go (zero external dependencies), runs on Linux, macOS and Windows.
 
